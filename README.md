@@ -1,7 +1,7 @@
 # Backend REST API – Katalog Produk UMKM Pertanian (JWT, Marshmallow, RBAC & Audit Log)
 
 **Nama:** Muchamad Rifky Rachmawan  
-**NIM:** 1125102209
+**NIM:** 1125102209  
 **Program Studi:** Teknik Informatika – STIKOM PGRI Banyuwangi 
 
 Proyek backend REST API berbasis **Flask** dengan arsitektur *polyglot persistence* (**MySQL** dan **MongoDB**) yang mengimplementasikan autentikasi **JWT**, validasi skema **Marshmallow**, kontrol akses berbasis peran (**RBAC**), serta pencatatan **Audit Log** otomatis.
